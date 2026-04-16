@@ -1,0 +1,22 @@
+# Dataset and data files
+*.csv
+data/
+applicant_data/
+*.xlsx
+*.xls
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/ 
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment files
+.env
+# Logs
+logs/
+*.log
+# Model files
+models/
+            
